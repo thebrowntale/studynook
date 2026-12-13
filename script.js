@@ -1,4 +1,4 @@
-const KEY = 'study-spots-v1';
+const KEY = 'ppsu-study-spots-v1';
 const LABELS = {
   noise: ['Silent', 'Quiet', 'Moderate', 'Chatty', 'Loud'],
   wifi: ['Barely there', 'Weak', 'OK', 'Good', 'Excellent'],
@@ -7,13 +7,16 @@ const LABELS = {
 };
 const NAMES = { noise: 'Noise', wifi: 'Wi-Fi', outlets: 'Outlets', busy: 'Crowd' };
 
-// Edit these to match YOUR campus. Values are 1-5.
+// Starting guesses for PPSU spots (values 1-5). Students correct them with ratings.
+// Edit names, areas and numbers to match what you actually know about the campus.
 const SEED = [
-  { id: 1, name: 'Library – Quiet Floor', area: 'Central Library, 2nd floor', noise: 1, wifi: 4, outlets: 3, busy: 4 },
-  { id: 2, name: 'Student Union Café', area: 'Union Building, ground floor', noise: 4, wifi: 3, outlets: 2, busy: 4 },
-  { id: 3, name: 'Oak Tree Lawn', area: 'Main lawn, near the gate', noise: 3, wifi: 2, outlets: 1, busy: 2 },
-  { id: 4, name: 'Engineering Atrium', area: 'Engineering Block', noise: 2, wifi: 5, outlets: 5, busy: 3 },
-  { id: 5, name: 'Garden Courtyard', area: 'Behind the canteen', noise: 2, wifi: 3, outlets: 1, busy: 1 }
+  { id: 1, name: 'Central Library (AC reading hall)', area: 'PPSU Library, open about 8 am to 10 pm', noise: 1, wifi: 4, outlets: 3, busy: 4 },
+  { id: 2, name: 'Lakeside Cafeteria', area: 'By the campus lake', noise: 3, wifi: 3, outlets: 2, busy: 3 },
+  { id: 3, name: 'Main Canteen', area: 'Canteen block', noise: 5, wifi: 3, outlets: 2, busy: 5 },
+  { id: 4, name: 'Garden and Fountain Area', area: 'Open lawn near the fountain', noise: 2, wifi: 2, outlets: 1, busy: 2 },
+  { id: 5, name: 'Engineering Building Corridors', area: 'School of Engineering buildings', noise: 3, wifi: 4, outlets: 3, busy: 3 },
+  { id: 6, name: 'Computer Lab Seating', area: 'CSE / MLAI labs, when no class is on', noise: 2, wifi: 5, outlets: 5, busy: 3 },
+  { id: 7, name: 'Hostel Common Room', area: 'Boys and girls hostel blocks', noise: 3, wifi: 4, outlets: 4, busy: 2 }
 ];
 
 const $ = id => document.getElementById(id);
