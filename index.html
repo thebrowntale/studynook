@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study Outside – Campus Study Spot Finder</title>
+<meta name="description" content="Find quiet, well-connected study spots on campus. Rate them and add photos.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="doodle">✦ study outside ✦</p>
+  <h1>Campus Study Spot Finder</h1>
+  <p>Quiet enough, fast enough, and a free outlet. Find your spot.</p>
+</header>
+<main>
+  <section class="filters" aria-label="Filters">
+    <label>Noise <select id="f-noise"><option value="5">Any</option><option value="2">Quiet (≤ 2)</option><option value="3">Moderate (≤ 3)</option></select></label>
+    <label>Wi-Fi <select id="f-wifi"><option value="1">Any</option><option value="3">OK or better</option><option value="4">Good or better</option></select></label>
+    <label>Outlets <select id="f-outlets"><option value="1">Any</option><option value="3">Some or more</option><option value="4">Plenty</option></select></label>
+    <label>Crowd <select id="f-busy"><option value="5">Any</option><option value="2">Calm (≤ 2)</option><option value="3">Steady (≤ 3)</option></select></label>
+    <label>Sort by <select id="f-sort"><option value="rating">Top rated</option><option value="noise">Quietest</option><option value="busy">Least crowded</option><option value="wifi">Best Wi-Fi</option></select></label>
+    <button id="addBtn" class="primary">+ Add a spot</button>
+  </section>
+  <p id="count" aria-live="polite"></p>
+  <section id="grid" class="grid"></section>
+</main>
+<dialog id="dlg"></dialog>
+<script src="script.js"></script>
+</body>
+</html>
